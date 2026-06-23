@@ -1,0 +1,12 @@
+{
+  "name": "inventory-app",
+  "version": "1.0.0",
+  "description": "Basic Express inventory management sample app.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}
